@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>穿梭线·炫文本编辑器 — 隐私政策</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 40px 20px;
+    font-family: "Microsoft YaHei UI", "PingFang SC", "Segoe UI", sans-serif;
+    background: #f5f7fb; color: #243044; line-height: 1.8; font-size: 15px;
+  }
+  .card {
+    max-width: 820px; margin: 0 auto; background: #fff;
+    border-radius: 14px; padding: 40px 48px;
+    box-shadow: 0 8px 30px rgba(32, 56, 100, .08);
+  }
+  h1 { margin: 0 0 8px; font-size: 26px; color: #1b2a44; }
+  .meta { color: #6b7a92; font-size: 13px; margin-bottom: 28px; }
+  h2 { font-size: 17px; color: #1b2a44; margin: 28px 0 10px; padding-left: 11px; border-left: 3px solid #2fa45b; }
+  p, li { margin: 8px 0; }
+  ul { padding-left: 22px; }
+  code {
+    background: #f0f3f8; padding: 1px 5px; border-radius: 4px;
+    font-family: Consolas, "Cascadia Code", monospace; font-size: 13px;
+  }
+  .notice {
+    background: #eef8f1; border: 1px solid #c6e8d2; border-radius: 8px;
+    padding: 14px 18px; color: #1c6b3c; margin: 18px 0;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { border: 1px solid #e3e8f0; padding: 9px 12px; text-align: left; vertical-align: top; }
+  th { background: #f7f9fc; color: #3b4b63; }
+  a { color: #1a73e8; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid #e8edf5; color: #6b7a92; font-size: 13px; }
+  @media (max-width: 600px) { .card { padding: 26px 20px; } }
+</style>
+</head>
+<body>
+<main class="card">
+  <h1>穿梭线·炫文本编辑器 — 隐私政策</h1>
+  <div class="meta">生效日期：2026 年 12 月 27 日 · 发布者：穿梭线 · 官网：<a href="https://vvline.github.io">https://vvline.github.io</a></div>
+
+  <div class="notice">
+    <strong>核心承诺：</strong>本软件完全在本地运行，不注册账号、不接入任何统计分析或广告 SDK，
+    不收集、不上传、不共享任何个人数据或文件内容。
+  </div>
+
+  <h2>1. 适用范围</h2>
+  <p>本政策适用于通过 Microsoft Store 及其他渠道安装的「穿梭线·炫文本编辑器」（英文名 VLNote），
+     包括其内置的普通文本编辑、 Markdown 文本编辑、换肤功能。</p>
+
+  <h2>2. 我们不收集的信息</h2>
+  <ul>
+    <li>不收集姓名、邮箱、电话、位置、通讯录、相册或任何个人账户信息；</li>
+    <li>不收集用户编辑的文档内容、文件名、浏览记录或图片内容；</li>
+    <li>不使用遥测、崩溃上报、行为统计、广告或第三方追踪服务；</li>
+    <li>除用户主动点击官网/客服链接外，软件运行期间不发起任何网络请求。</li>
+  </ul>
+
+  <h2>3. 本机机器码与授权验证</h2>
+  <p>为绑定注册码并防止授权被复制，软件首次运行时会<strong>仅在本机</strong>读取以下硬件标识并计算单向摘要，生成 32 位机器码：</p>
+  <ul>
+    <li>CPU 名称与 CPUID 签名；</li>
+    <li>主板固件信息（SMBIOS 厂商、型号、序列号、系统 UUID）；</li>
+    <li>物理网卡 MAC 地址（已排除蓝牙与虚拟网卡）。</li>
+  </ul>
+  <p>上述硬件信息仅用于本机计算机器码与本地校验注册码，<strong>不会上传、存储为明文或发送给任何服务器</strong>；
+     软件不读取系统盘卷序列号、计算机名、用户名等系统安装信息。试用期状态同样在本机保存与校验。</p>
+
+  <h2>4. 本地存储的数据</h2>
+  <table>
+    <tr><th>数据</th><th>保存位置</th><th>用途</th></tr>
+    <tr>
+      <td>界面设置、皮肤、最近打开记录、注册码</td>
+      <td><code>%LOCALAPPDATA%\VLNote\config.json</code></td>
+      <td>记住用户偏好与授权状态，仅本机可读</td>
+    </tr>
+    <tr>
+      <td>用户打开或保存的文件</td>
+      <td>仅由用户指定的路径</td>
+      <td>软件不主动扫描或上传磁盘内容</td>
+    </tr>
+  </table>
+  <p>用户可通过卸载应用或删除上述本机文件/注册表项清除全部本地数据。</p>
+
+  <h2>5. 文件关联与系统权限</h2>
+  <p>Microsoft Store 版本仅声明 <code>.txt</code>、<code>.md</code> 的文件关联，用于双击打开文本；
+     不申请网络、位置、摄像头、麦克风、联系人或其他系统敏感权限。</p>
+
+  <h2>6. 第三方组件</h2>
+  <p>文本编辑内核使用开源组件 AvalonEdit（MIT 许可），内置表情与壁纸素材遵循各自开源许可，
+     详细清单与许可文本随软件附带于 <code>Assets/THIRD-PARTY-NOTICES.txt</code> 与 <code>Assets/Apache-2.0-LICENSE.txt</code> 等文件。</p>
+
+  <h2>7. 儿童隐私</h2>
+  <p>本软件为通用文本编辑工具，不面向 13 岁以下儿童，且不会收集任何个人信息。</p>
+
+  <h2>8. 政策更新与联系方式</h2>
+  <p>若未来政策有变更，将在本页面及 Microsoft Store 商店列表中更新并注明生效日期。如有疑问，请联系：</p>
+  <ul>
+    <li>QQ：2388323489</li>
+    <li>邮箱：<a href="mailto:2388323489@qq.com">2388323489@qq.com</a></li>
+    <li>官网：<a href="https://vvline.github.io">https://vvline.github.io</a></li>
+  </ul>
+
+  <footer>© 2026 穿梭线软件 · 穿梭线·炫文本编辑器</footer>
+</main>
+</body>
+</html>
